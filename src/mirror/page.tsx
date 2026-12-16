@@ -1059,23 +1059,48 @@ const fixes = `
   }
 }
 @media (min-width: 1200px) {
-  .mirror-page .container,
-  .mirror-page .container-sm,
-  .mirror-page .container-md,
-  .mirror-page .container-lg,
-  .mirror-page .container-xl,
-  .mirror-page .container-xxl,
   .mirror-page .elementor-section.elementor-section-boxed > .elementor-container {
     max-width: none !important;
     width: 100% !important;
+    box-sizing: border-box !important;
+  }
+  .mirror-page .elementor-top-section.elementor-section-boxed > .elementor-container,
+  .mirror-page .elementor-top-section.elementor-section-full_width > .elementor-container,
+  .mirror-page .about-sec > .container,
+  .mirror-page .blog-section > .container,
+  .mirror-page .footer .container,
+  .mirror-page .footer-bottom .container {
+    padding-left: clamp(36px, 4vw, 88px) !important;
+    padding-right: clamp(36px, 4vw, 88px) !important;
+    box-sizing: border-box !important;
+  }
+  .mirror-page .about-sec > .container,
+  .mirror-page .blog-section > .container,
+  .mirror-page .footer .container,
+  .mirror-page .footer-bottom .container {
+    max-width: none !important;
+    width: 100% !important;
+  }
+  .mirror-page .elementor-inner-section.elementor-section-boxed > .elementor-container,
+  .mirror-page .elementor-element-4952c13 > .elementor-container {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
   }
   .mirror-page .e-con {
     --container-max-width: 100%;
   }
-  .mirror-page .e-con-boxed > .e-con-inner {
+  .mirror-page .e-con-boxed:not(.elementor-element-e7fc08a) > .e-con-inner {
     max-width: none !important;
     width: 100% !important;
     box-sizing: border-box;
+  }
+  .mirror-page .about-img img,
+  .mirror-page .abt-img img,
+  .mirror-page .services img,
+  .mirror-page .blog-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
   }
   .mirror-page .cr-facts,
   .mirror-page .cr-place-facts,
@@ -1084,7 +1109,6 @@ const fixes = `
   .mirror-page .cr-place-prices,
   .mirror-page .cr-place-more,
   .mirror-page .cr-trustindex,
-  .mirror-page .cr-book,
   .mirror-page .cr-vehicle-note {
     max-width: none;
   }
