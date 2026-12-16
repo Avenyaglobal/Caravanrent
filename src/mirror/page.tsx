@@ -1058,6 +1058,37 @@ const fixes = `
     height: auto !important;
   }
 }
+@media (min-width: 1200px) {
+  .mirror-page .container,
+  .mirror-page .container-sm,
+  .mirror-page .container-md,
+  .mirror-page .container-lg,
+  .mirror-page .container-xl,
+  .mirror-page .container-xxl,
+  .mirror-page .elementor-section.elementor-section-boxed > .elementor-container {
+    max-width: none !important;
+    width: 100% !important;
+  }
+  .mirror-page .e-con {
+    --container-max-width: 100%;
+  }
+  .mirror-page .e-con-boxed > .e-con-inner {
+    max-width: none !important;
+    width: 100% !important;
+    box-sizing: border-box;
+  }
+  .mirror-page .cr-facts,
+  .mirror-page .cr-place-facts,
+  .mirror-page .cr-place-copy,
+  .mirror-page .cr-place-fleet,
+  .mirror-page .cr-place-prices,
+  .mirror-page .cr-place-more,
+  .mirror-page .cr-trustindex,
+  .mirror-page .cr-book,
+  .mirror-page .cr-vehicle-note {
+    max-width: none;
+  }
+}
 `;
 
 export function languageFromPath(pathname: string): Lang {
