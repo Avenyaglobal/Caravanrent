@@ -313,7 +313,7 @@ export function quoteFor(vehicleId: string, from: string, to: string) {
     rental,
     cleaning: 50,
     total: rental + 50,
-    deposit: van.auto ? 1200 : 800,
+    deposit: van.auto ? 1200 : 1000,
   };
 }
 

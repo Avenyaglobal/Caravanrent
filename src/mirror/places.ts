@@ -30,7 +30,7 @@ const shared = {
   es: {
     fleetTitle: "Autocaravanas disponibles",
     pricesTitle: "Precio por día",
-    priceNote: "El primer precio es cambio manual (Ford y Peugeot). El segundo es automático (Fiat). Mínimo 3 días. Limpieza final 50 €. Depósito 800 € en manual y 1.200 € en automático. Kilómetros ilimitados en España y Starlink incluidos.",
+    priceNote: "El primer precio es cambio manual (Ford y Peugeot). El segundo es automático (Fiat). Mínimo 3 días. Limpieza final 50 €. Depósito 1.000 € en manual y 1.200 € en automático. Kilómetros ilimitados en España y Starlink incluidos.",
     moreTitle: "Otras recogidas",
     cta: "Ver fechas",
     manual: "Manual",
@@ -46,7 +46,7 @@ const shared = {
   en: {
     fleetTitle: "Motorhomes available",
     pricesTitle: "Price per day",
-    priceNote: "The first price is manual (Ford and Peugeot). The second is automatic (Fiat). Minimum 3 days. Final clean 50 €. Deposit 800 € for manual and 1,200 € for automatic. Unlimited mileage in Spain and Starlink are included.",
+    priceNote: "The first price is manual (Ford and Peugeot). The second is automatic (Fiat). Minimum 3 days. Final clean 50 €. Deposit 1,000 € for manual and 1,200 € for automatic. Unlimited mileage in Spain and Starlink are included.",
     moreTitle: "Other pickup points",
     cta: "See dates",
     manual: "Manual",
@@ -62,7 +62,7 @@ const shared = {
   fr: {
     fleetTitle: "Camping-cars disponibles",
     pricesTitle: "Prix par jour",
-    priceNote: "Le premier prix est la boîte manuelle (Ford et Peugeot). Le second est l'automatique (Fiat). Minimum 3 jours. Nettoyage final 50 €. Caution 800 € en manuel et 1 200 € en automatique. Kilométrage illimité en Espagne et Starlink inclus.",
+    priceNote: "Le premier prix est la boîte manuelle (Ford et Peugeot). Le second est l'automatique (Fiat). Minimum 3 jours. Nettoyage final 50 €. Caution 1 000 € en manuel et 1 200 € en automatique. Kilométrage illimité en Espagne et Starlink inclus.",
     moreTitle: "Autres prises en charge",
     cta: "Voir les dates",
     manual: "Manuelle",
@@ -78,7 +78,7 @@ const shared = {
   de: {
     fleetTitle: "Verfügbare Wohnmobile",
     pricesTitle: "Preis pro Tag",
-    priceNote: "Der erste Preis ist Schaltung (Ford und Peugeot). Der zweite ist Automatik (Fiat). Mindestens 3 Tage. Endreinigung 50 €. Kaution 800 € bei Schaltung und 1.200 € bei Automatik. Unbegrenzte Kilometer in Spanien und Starlink sind inklusive.",
+    priceNote: "Der erste Preis ist Schaltung (Ford und Peugeot). Der zweite ist Automatik (Fiat). Mindestens 3 Tage. Endreinigung 50 €. Kaution 1.000 € bei Schaltung und 1.200 € bei Automatik. Unbegrenzte Kilometer in Spanien und Starlink sind inklusive.",
     moreTitle: "Andere Abholorte",
     cta: "Termine ansehen",
     manual: "Schaltung",
@@ -94,7 +94,7 @@ const shared = {
   ru: {
     fleetTitle: "Доступные автодома",
     pricesTitle: "Цена за день",
-    priceNote: "Первая цена — механика (Ford и Peugeot). Вторая — автомат (Fiat). Минимум 3 дня. Финальная уборка 50 €. Депозит 800 € на механике и 1 200 € на автомате. Безлимитный пробег по Испании и Starlink входят в стоимость.",
+    priceNote: "Первая цена — механика (Ford и Peugeot). Вторая — автомат (Fiat). Минимум 3 дня. Финальная уборка 50 €. Депозит 1 000 € на механике и 1 200 € на автомате. Безлимитный пробег по Испании и Starlink входят в стоимость.",
     moreTitle: "Другие места выдачи",
     cta: "Смотреть даты",
     manual: "Механика",
@@ -110,7 +110,7 @@ const shared = {
   ua: {
     fleetTitle: "Доступні автодоми",
     pricesTitle: "Ціна за день",
-    priceNote: "Перша ціна — механіка (Ford і Peugeot). Друга — автомат (Fiat). Мінімум 3 дні. Фінальне прибирання 50 €. Депозит 800 € на механіці та 1 200 € на автоматі. Безлімітний пробіг Іспанією і Starlink входять у вартість.",
+    priceNote: "Перша ціна — механіка (Ford і Peugeot). Друга — автомат (Fiat). Мінімум 3 дні. Фінальне прибирання 50 €. Депозит 1 000 € на механіці та 1 200 € на автоматі. Безлімітний пробіг Іспанією і Starlink входять у вартість.",
     moreTitle: "Інші місця видачі",
     cta: "Дивитися дати",
     manual: "Механіка",
