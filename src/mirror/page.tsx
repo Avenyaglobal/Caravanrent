@@ -7,7 +7,7 @@ import extraCss from "@/mirror/extra.css?raw";
 import { startMirrorBehaviors } from "@/mirror/behaviors";
 import { localizeHtml } from "@/mirror/localize";
 import { languages, pageMeta, pagePath, siteOrigin, type Lang } from "@/mirror/locales";
-import { seoPostByPath } from "@/mirror/seo-posts";
+import { seoPostByPath, seoPostImagePaths } from "@/mirror/seo-posts";
 import { getPageHtml } from "@/mirror/sources";
 import { placeHtml, placeMeta } from "@/mirror/places";
 
@@ -111,6 +111,13 @@ const fixes = `
 .mirror-page img { max-width: 100%; height: auto; }
 .mirror-page iframe { max-width: 100%; }
 .mirror-page .blog-section { padding-top: 0 !important; padding-bottom: 0 !important; }
+.mirror-page .cr-article-gallery { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 8px 0 22px; }
+.mirror-page .cr-article-gallery figure { margin: 0; }
+.mirror-page .cr-article-gallery img { width: 100%; height: auto; object-fit: contain; border-radius: 16px; }
+.mirror-page .cr-article-gallery figcaption { margin-top: 6px; color: #201f1d; font-size: 14px; line-height: 1.4; }
+@media (min-width: 768px) {
+  .mirror-page .cr-article-gallery { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
 .mirror-page .card-collapse,
 .mirror-page .card-collapse.show { display: block !important; height: auto !important; overflow: visible !important; }
 .mirror-page .faq-title > a { cursor: default; pointer-events: none; padding-right: 0 !important; }
@@ -1160,6 +1167,7 @@ function seoHead(lang: Lang, post: NonNullable<ReturnType<typeof seoPostByPath>>
   const path = pathOf(lang);
   const canonical = `${siteOrigin}${path}`;
   const image = `${siteOrigin}${post.image}`;
+  const images = seoPostImagePaths(post).map((path) => `${siteOrigin}${path}`);
   const graph = {
     "@context": "https://schema.org",
     "@graph": [
@@ -1167,7 +1175,7 @@ function seoHead(lang: Lang, post: NonNullable<ReturnType<typeof seoPostByPath>>
         "@type": "BlogPosting",
         headline: locale.h1,
         description: locale.description,
-        image,
+        image: images.length > 1 ? images : image,
         author: { "@type": "Organization", name: "Caravan Rent Alicante" },
         publisher: { "@type": "Organization", name: "Caravan Rent Alicante", logo: { "@type": "ImageObject", url: `${siteOrigin}/og.jpg` } },
         datePublished: post.datePublished,

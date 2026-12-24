@@ -221,7 +221,14 @@ export function esc(value: string) {
     .replace(/"/g, "&" + "quot;");
 }
 
-export function articleBodyHtml(locale: SeoLocale, lang: Lang) {
+export type InlineGallery = {
+  sectionIndex: number;
+  h3Index: number;
+  afterParagraphIndex: number;
+  images: { src: string; width: number; height: number; alt: string; caption: string }[];
+};
+
+export function articleBodyHtml(locale: SeoLocale, lang: Lang, gallery?: InlineGallery | null) {
   const faqTitle: Record<Lang, string> = {
     es: "Preguntas frecuentes",
     en: "Frequently asked questions",
@@ -230,14 +237,36 @@ export function articleBodyHtml(locale: SeoLocale, lang: Lang) {
     ru: "Частые вопросы",
     ua: "Часті питання",
   };
-  const parts = locale.sections.map((section) => {
+  const parts = locale.sections.map((section, sectionIndex) => {
     const h3 = (section.h3 ?? [])
-      .map((item) => `<h3>${esc(item.heading)}</h3>${item.paragraphs.map((part) => paragraphHtml(part, lang)).join("")}`)
+      .map((item, h3Index) => {
+        const paragraphs = item.paragraphs.map((part) => paragraphHtml(part, lang));
+        if (
+          gallery &&
+          gallery.sectionIndex === sectionIndex &&
+          gallery.h3Index === h3Index &&
+          gallery.images.length
+        ) {
+          const at = Math.min(gallery.afterParagraphIndex + 1, paragraphs.length);
+          paragraphs.splice(at, 0, galleryHtml(gallery.images));
+        }
+        return `<h3>${esc(item.heading)}</h3>${paragraphs.join("")}`;
+      })
       .join("");
     return `<h2>${esc(section.h2)}</h2>${section.paragraphs.map((part) => paragraphHtml(part, lang)).join("")}${h3}`;
   });
   const faq = locale.faq.map((item) => `<h3>${esc(item.q)}</h3><p>${esc(item.a)}</p>`).join("");
   return `${parts.join("")}<h2>${faqTitle[lang]}</h2>${faq}`;
+}
+
+function galleryHtml(images: InlineGallery["images"]) {
+  const figures = images
+    .map(
+      (image) =>
+        `<figure><img src="${esc(image.src)}" width="${image.width}" height="${image.height}" alt="${esc(image.alt)}" loading="lazy" decoding="async"><figcaption>${esc(image.caption)}</figcaption></figure>`,
+    )
+    .join("");
+  return `<div class="cr-article-gallery">${figures}</div>`;
 }
 
 function paragraphHtml(part: RichText, lang: Lang) {

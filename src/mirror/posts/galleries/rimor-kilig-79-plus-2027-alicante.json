@@ -1,0 +1,104 @@
+{
+  "articleId": "rimor-kilig-79-plus-2027-alicante",
+  "placement": {
+    "sectionIndex": 0,
+    "h3Index": 0,
+    "afterParagraphIndex": 1,
+    "layout": "inline-gallery"
+  },
+  "images": [
+    {
+      "src": "/blog/rimor-kilig-79-plus-interior-salon.webp",
+      "width": 1536,
+      "height": 1045,
+      "locales": {
+        "es": {
+          "alt": "Salón de día de la Rimor Kilig 79 Plus con dos mesas y asientos",
+          "caption": "Salón de día con dos mesas."
+        },
+        "en": {
+          "alt": "Rimor Kilig 79 Plus daytime lounge with two tables and seating",
+          "caption": "Daytime lounge with two tables."
+        },
+        "fr": {
+          "alt": "Salon de jour du Rimor Kilig 79 Plus avec deux tables et des sièges",
+          "caption": "Salon de jour avec deux tables."
+        },
+        "de": {
+          "alt": "Wohnbereich des Rimor Kilig 79 Plus mit zwei Tischen und Sitzplätzen",
+          "caption": "Wohnbereich am Tag mit zwei Tischen."
+        },
+        "ru": {
+          "alt": "Дневная зона салона Rimor Kilig 79 Plus с двумя столами и сиденьями",
+          "caption": "Салон в дневном режиме с двумя столами."
+        },
+        "uk": {
+          "alt": "Денна зона салону Rimor Kilig 79 Plus із двома столами та сидіннями",
+          "caption": "Салон у денному режимі з двома столами."
+        }
+      }
+    },
+    {
+      "src": "/blog/rimor-kilig-79-plus-interior-drop-down-bed.webp",
+      "width": 1536,
+      "height": 1045,
+      "locales": {
+        "es": {
+          "alt": "Cama abatible sobre el salón de la Rimor Kilig 79 Plus",
+          "caption": "Cama abatible sobre la zona de estar."
+        },
+        "en": {
+          "alt": "Drop-down bed above the lounge in the Rimor Kilig 79 Plus",
+          "caption": "Drop-down bed above the lounge."
+        },
+        "fr": {
+          "alt": "Lit de pavillon au-dessus du salon du Rimor Kilig 79 Plus",
+          "caption": "Lit de pavillon au-dessus du salon."
+        },
+        "de": {
+          "alt": "Hubbett über der Sitzgruppe im Rimor Kilig 79 Plus",
+          "caption": "Hubbett über dem Wohnbereich."
+        },
+        "ru": {
+          "alt": "Опускающаяся кровать над гостиной автодома Rimor Kilig 79 Plus",
+          "caption": "Опускающаяся кровать над гостиной."
+        },
+        "uk": {
+          "alt": "Опускне ліжко над зоною відпочинку автодому Rimor Kilig 79 Plus",
+          "caption": "Опускне ліжко над зоною відпочинку."
+        }
+      }
+    },
+    {
+      "src": "/blog/rimor-kilig-79-plus-interior-bunk-beds.webp",
+      "width": 1536,
+      "height": 1045,
+      "locales": {
+        "es": {
+          "alt": "Literas con escalera en la Rimor Kilig 79 Plus",
+          "caption": "Literas con escalera."
+        },
+        "en": {
+          "alt": "Bunk beds with a ladder inside the Rimor Kilig 79 Plus",
+          "caption": "Bunk beds with a ladder."
+        },
+        "fr": {
+          "alt": "Lits superposés avec échelle dans le Rimor Kilig 79 Plus",
+          "caption": "Lits superposés avec échelle."
+        },
+        "de": {
+          "alt": "Etagenbetten mit Leiter im Rimor Kilig 79 Plus",
+          "caption": "Etagenbetten mit Leiter."
+        },
+        "ru": {
+          "alt": "Двухъярусная кровать с лестницей внутри автодома Rimor Kilig 79 Plus",
+          "caption": "Двухъярусная кровать с лестницей."
+        },
+        "uk": {
+          "alt": "Двоярусне ліжко з драбиною в автодомі Rimor Kilig 79 Plus",
+          "caption": "Двоярусне ліжко з драбиною."
+        }
+      }
+    }
+  ]
+}

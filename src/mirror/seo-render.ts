@@ -1,8 +1,8 @@
 import articleHtml from "../../public/mirror/the-advantages-of-traveling-in-motorhomes-in-spain/index.html?raw";
 import type { Lang } from "@/mirror/locales";
 import { pagePath } from "@/mirror/locales";
-import { articleBodyHtml, esc, type SeoPost } from "@/mirror/seo-post-check";
-import { seoPosts, seoPostByPath } from "@/mirror/seo-posts";
+import { articleBodyHtml, esc, type InlineGallery, type SeoPost } from "@/mirror/seo-post-check";
+import { seoGallery, seoPostByPath, seoPosts } from "@/mirror/seo-posts";
 
 function extractBody(html: string) {
   const match = html.match(/<body[^>]*>([\s\S]*)<\/body>/i);
@@ -45,11 +45,33 @@ export function renderSeoArticle(path: string, lang: Lang) {
   const rest = html.slice(heroEnd);
   const imgAt = hero.indexOf('<img fetchpriority="high"');
   const imgClose = imgAt < 0 ? -1 : hero.indexOf(">", imgAt);
+  const cover = coverSize[post.image] ?? [1500, 1000];
   const heroHtml =
     imgAt < 0
       ? hero
-      : `${hero.slice(0, imgAt)}<img width="1500" height="1000" src="${esc(post.image)}" class="img-fluid wp-post-image" alt="${esc(locale.alt)}" decoding="async">${hero.slice(imgClose + 1)}`;
-  return replaceDivInner(heroHtml + rest, "blog-description entry-content", articleBodyHtml(locale, lang));
+      : `${hero.slice(0, imgAt)}<img width="${cover[0]}" height="${cover[1]}" src="${esc(post.image)}" class="img-fluid wp-post-image" alt="${esc(locale.alt)}" decoding="async">${hero.slice(imgClose + 1)}`;
+  return replaceDivInner(heroHtml + rest, "blog-description entry-content", articleBodyHtml(locale, lang, inlineGallery(post, lang)));
+}
+
+const coverSize: Record<string, [number, number]> = {
+  "/blog/rimor-kilig-79-plus-2027-alicante.webp": [1536, 865],
+};
+
+function inlineGallery(post: SeoPost, lang: Lang): InlineGallery | null {
+  const gallery = seoGallery(post.id);
+  if (!gallery) return null;
+  return {
+    sectionIndex: gallery.sectionIndex,
+    h3Index: gallery.h3Index,
+    afterParagraphIndex: gallery.afterParagraphIndex,
+    images: gallery.images.map((image) => ({
+      src: image.src,
+      width: image.width,
+      height: image.height,
+      alt: image.locales[lang].alt,
+      caption: image.locales[lang].caption,
+    })),
+  };
 }
 
 function publishedPosts() {
