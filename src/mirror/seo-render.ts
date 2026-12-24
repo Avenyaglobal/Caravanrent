@@ -57,10 +57,16 @@ export function renderSeoArticle(path: string, lang: Lang) {
   const imgAt = hero.indexOf('<img fetchpriority="high"');
   const imgClose = imgAt < 0 ? -1 : hero.indexOf(">", imgAt);
   const cover = coverSize[post.image] ?? [1500, 1000];
-  const heroHtml =
-    imgAt < 0
-      ? hero
-      : `${hero.slice(0, imgAt)}<img width="${cover[0]}" height="${cover[1]}" src="${esc(post.image)}" class="img-fluid wp-post-image" alt="${esc(locale.alt)}" decoding="async">${hero.slice(imgClose + 1)}`;
+  const image = `<img width="${cover[0]}" height="${cover[1]}" src="${esc(post.image)}" class="img-fluid wp-post-image" alt="${esc(locale.alt)}" decoding="async">`;
+  let heroHtml = hero;
+  if (imgAt >= 0) {
+    const open = hero.lastIndexOf("<a ", imgAt);
+    const close = hero.indexOf("</a>", imgClose);
+    const wrapped = open >= 0 && close > imgClose && /^<a\b[^>]*>\s*$/.test(hero.slice(open, imgAt));
+    heroHtml = wrapped
+      ? `${hero.slice(0, open)}${image}${hero.slice(close + "</a>".length)}`
+      : `${hero.slice(0, imgAt)}${image}${hero.slice(imgClose + 1)}`;
+  }
   return replaceDivInner(heroHtml + rest, "blog-description entry-content", articleBodyHtml(locale, lang, inlineGallery(post, lang)));
 }
 
@@ -150,6 +156,10 @@ function replaceRecentPosts(html: string, lang: Lang, currentId: string) {
     .map((post) => recentItem(post, lang))
     .join("");
   return `${html.slice(0, start + head.length)}${items}${html.slice(end)}`;
+}
+
+export function injectRecentPosts(html: string, lang: Lang) {
+  return replaceRecentPosts(html, lang, "");
 }
 
 function replacePreviousPost(html: string, lang: Lang, currentId: string) {

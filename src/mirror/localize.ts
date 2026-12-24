@@ -1,6 +1,6 @@
 import { articlePhrases } from "@/mirror/article-phrases";
 import { seoAlternatePath } from "@/mirror/seo-posts";
-import { injectHomeBlogCards, injectPublishedBlogCards } from "@/mirror/seo-render";
+import { injectHomeBlogCards, injectPublishedBlogCards, injectRecentPosts } from "@/mirror/seo-render";
 import { contentSlugs } from "@/mirror/sources";
 import { homePlaceLinks } from "@/mirror/places";
 import siteHeader from "@/mirror/site-header.html?raw";
@@ -196,7 +196,7 @@ const googleReview =
 
 export function localizeHtml(html: string, lang: Lang, slug = "") {
   let source = html;
-  if (slug === "category/blog") source = injectPublishedBlogCards(html, lang);
+  if (slug === "category/blog") source = injectRecentPosts(injectPublishedBlogCards(html, lang), lang);
   if (!slug) source = injectHomeBlogCards(html, lang);
   if (slug === "category/blog" || slug === "privacy-policy-2" || slug === "terms-conditions") {
     source = source
