@@ -726,7 +726,7 @@ const pages: Record<PlaceSlug, Record<Lang, Copy>> = {
 const fleet = [
   {
     href: "/mirror/ford-rimor-kilig-79-plus",
-    img: "/mirror/wp-content/uploads/2026/12/rimor-hero.webp",
+    img: "/mirror/wp-content/uploads/2026/12/rimor-coast-hero.webp",
     name: "Ford Rimor",
     auto: true,
   },
