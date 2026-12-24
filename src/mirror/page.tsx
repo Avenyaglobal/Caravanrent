@@ -93,12 +93,12 @@ const pageCopy: Record<string, Record<Lang, { title: string; description: string
     ua: { title: "Оренда Peugeot Chausson в Аліканте | Caravan Rent", description: "Peugeot Chausson 724 в Аліканте, Торрев'єсі та Ельче. Дизель, механіка, 5 місць і 6 спальних. Від 120 € на день." },
   },
   "ford-rimor-kilig-79-plus": {
-    es: { title: "Alquiler Ford Rimor Kilig 79 Plus en Alicante | Caravan Rent", description: "Ford Rimor Kilig 79 Plus automático: 7 cinturones, 7 camas, 6,97 m. Mismas condiciones que el Fiat. Desde 130 € al día. Recogida en Alicante, Torrevieja y el aeropuerto." },
-    en: { title: "Ford Rimor Kilig 79 Plus motorhome rental in Alicante | Caravan Rent", description: "Automatic Ford Rimor Kilig 79 Plus: 7 seatbelts, 7 beds, 6.97 m. Same conditions as the Fiat. From €130 a day. Pickup in Alicante, Torrevieja and the airport." },
-    fr: { title: "Location Ford Rimor Kilig 79 Plus à Alicante | Caravan Rent", description: "Ford Rimor Kilig 79 Plus automatique : 7 ceintures, 7 couchages, 6,97 m. Mêmes conditions que le Fiat. Dès 130 € par jour." },
-    de: { title: "Ford Rimor Kilig 79 Plus in Alicante mieten | Caravan Rent", description: "Ford Rimor Kilig 79 Plus Automatik: 7 Gurte, 7 Betten, 6,97 m. Gleiche Bedingungen wie der Fiat. Ab 130 € pro Tag." },
-    ru: { title: "Аренда Ford Rimor Kilig 79 Plus в Аликанте | Caravan Rent", description: "Ford Rimor Kilig 79 Plus, автомат: 7 ремней, 7 спальных мест, 6,97 м. Условия как у Fiat. От 130 € в день." },
-    ua: { title: "Оренда Ford Rimor Kilig 79 Plus в Аліканте | Caravan Rent", description: "Ford Rimor Kilig 79 Plus, автомат: 7 ременів, 7 спальних місць, 6,97 м. Умови як у Fiat. Від 130 € на день." },
+    es: { title: "Alquiler Ford Rimor Kilig 79 Plus en Alicante | Caravan Rent", description: "Ford Rimor Kilig 79 Plus automático: 7 cinturones, 7 camas, 6,97 m. Mismas condiciones que el McLouis. Desde 130 € al día. Recogida en Alicante, Torrevieja y el aeropuerto." },
+    en: { title: "Ford Rimor Kilig 79 Plus motorhome rental in Alicante | Caravan Rent", description: "Automatic Ford Rimor Kilig 79 Plus: 7 seatbelts, 7 beds, 6.97 m. Same conditions as the McLouis. From €130 a day. Pickup in Alicante, Torrevieja and the airport." },
+    fr: { title: "Location Ford Rimor Kilig 79 Plus à Alicante | Caravan Rent", description: "Ford Rimor Kilig 79 Plus automatique : 7 ceintures, 7 couchages, 6,97 m. Mêmes conditions que le McLouis. Dès 130 € par jour." },
+    de: { title: "Ford Rimor Kilig 79 Plus in Alicante mieten | Caravan Rent", description: "Ford Rimor Kilig 79 Plus Automatik: 7 Gurte, 7 Betten, 6,97 m. Gleiche Bedingungen wie der McLouis. Ab 130 € pro Tag." },
+    ru: { title: "Аренда Ford Rimor Kilig 79 Plus в Аликанте | Caravan Rent", description: "Ford Rimor Kilig 79 Plus, автомат: 7 ремней, 7 спальных мест, 6,97 м. Условия как у McLouis. От 130 € в день." },
+    ua: { title: "Оренда Ford Rimor Kilig 79 Plus в Аліканте | Caravan Rent", description: "Ford Rimor Kilig 79 Plus, автомат: 7 ременів, 7 спальних місць, 6,97 м. Умови як у McLouis. Від 130 € на день." },
   },
 };
 
