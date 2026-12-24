@@ -8,6 +8,8 @@ export const Route = createFileRoute("/$")({
       chausson: "/peugeot-chausson",
       weinsberg: "/ford-weinsberg",
       mclouis: "/fiat-mclouis-mc4-379",
+      rimor: "/ford-rimor-kilig-79-plus",
+      kilig: "/ford-rimor-kilig-79-plus",
     };
     if (aliases[splat]) throw redirect({ href: aliases[splat] });
     if (splat === "uk" || splat.startsWith("uk/")) {

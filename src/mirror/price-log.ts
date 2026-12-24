@@ -1,6 +1,6 @@
 import { createServerFn } from "@tanstack/react-start";
 
-const known = new Set(["ford-weinsberg", "peugeot-chausson", "fiat-mclouis-mc4-379"]);
+const known = new Set(["ford-weinsberg", "peugeot-chausson", "fiat-mclouis-mc4-379", "ford-rimor-kilig-79-plus"]);
 
 function realDay(iso: string) {
   const [year, month, day] = iso.split("-").map(Number);

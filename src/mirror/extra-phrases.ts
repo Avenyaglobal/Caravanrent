@@ -67,6 +67,13 @@ const uiPhrases: Record<string, Partial<Record<Lang, string>>> = {
   "Model: Chausson": row("Modelo: Chausson 724 EtapeLine", "Modèle : Chausson 724 EtapeLine", "Modell: Chausson 724 EtapeLine", "Модель: Chausson 724 EtapeLine", "Модель: Chausson 724 EtapeLine", "Model: Chausson 724 EtapeLine"),
   "Length: 7167 cm": row("Longitud: 7,17 m", "Longueur : 7,17 m", "Länge: 7,17 m", "Длина: 7,17 м", "Довжина: 7,17 м", "Length: 7.17 m"),
   "Beds: 6 person": row("Camas: 6 personas", "Couchages : 6 personnes", "Betten: 6 Personen", "Спальных мест: 6", "Спальних місць: 6"),
+  "Model: Rimor": row("Modelo: Rimor Kilig 79 Plus", "Modèle : Rimor Kilig 79 Plus", "Modell: Rimor Kilig 79 Plus", "Модель: Rimor Kilig 79 Plus", "Модель: Rimor Kilig 79 Plus", "Model: Rimor Kilig 79 Plus"),
+  "Length: 6970 cm": row("Longitud: 6,97 m", "Longueur : 6,97 m", "Länge: 6,97 m", "Длина: 6,97 м", "Довжина: 6,97 м", "Length: 6.97 m"),
+  "Width: 2340 cm": row("Anchura: 2,34 m", "Largeur : 2,34 m", "Breite: 2,34 m", "Ширина: 2,34 м", "Ширина: 2,34 м", "Width: 2.34 m"),
+  "Height: 2845 cm": row("Altura: 2,85 m", "Hauteur : 2,85 m", "Höhe: 2,85 m", "Высота: 2,85 м", "Висота: 2,85 м", "Height: 2.85 m"),
+  "7 person": row("7 personas", "7 personnes", "7 Personen", "7 человек", "7 осіб"),
+  "Seats: 7 person": row("Plazas: 7 personas", "Places : 7 personnes", "Sitze: 7 Personen", "Мест: 7 человек", "Місць: 7 осіб"),
+  "Beds: 7 person": row("Camas: 7 personas", "Couchages : 7 personnes", "Betten: 7 Personen", "Спальных мест: 7", "Спальних місць: 7"),
   "1. Introduction": row("1. Introducción", "1. Introduction", "1. Einleitung", "1. Введение", "1. Вступ"),
   "Welcome to Caravan Rent Alicante. We are committed to safeguarding your privacy and ensuring that your personal data is protected. This Privacy Policy outlines how we collect, use, and protect your information when you use our services and visit our website, /mirror.": row(
     "Bienvenido a Caravan Rent Alicante. Cuidamos tu privacidad y tus datos personales. Esta política explica cómo los recogemos, usamos y protegemos cuando usas nuestros servicios o visitas la web.",

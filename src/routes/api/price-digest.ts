@@ -2,11 +2,12 @@ import { createFileRoute } from "@tanstack/react-router";
 import nodemailer from "nodemailer";
 
 const TO = "caravanrentalicante@gmail.com";
-const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson"] as const;
+const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson", "ford-rimor-kilig-79-plus"] as const;
 const NAMES: Record<(typeof ORDER)[number], string> = {
   "fiat-mclouis-mc4-379": "Фиат",
   "ford-weinsberg": "Форд",
   "peugeot-chausson": "Пежо",
+  "ford-rimor-kilig-79-plus": "Римор",
 };
 const EMPTY = "За прошедшие сутки просмотров цен не было.";
 

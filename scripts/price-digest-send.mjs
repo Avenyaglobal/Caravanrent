@@ -1,10 +1,11 @@
 import { readFile, writeFile } from "node:fs/promises";
 
-const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson"];
+const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson", "ford-rimor-kilig-79-plus"];
 const NAMES = {
   "fiat-mclouis-mc4-379": "Фиат",
   "ford-weinsberg": "Форд",
   "peugeot-chausson": "Пежо",
+  "ford-rimor-kilig-79-plus": "Римор",
 };
 const EMPTY = "За прошедшие сутки просмотров цен не было.";
 

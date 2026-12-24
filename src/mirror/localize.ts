@@ -330,6 +330,14 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
       ru: `от ${peugeotPrice} €/день · 5 мест · 6 спальных · механика`,
       ua: `від ${peugeotPrice} €/день · 5 місць · 6 спальних · механіка`,
     },
+    "Ford Rimor Kilig 79 Plus": {
+      es: "desde 130 €/día · 7 plazas · 7 camas · automático",
+      en: "from €130/day · 7 seats · 7 beds · automatic",
+      fr: "dès 130 €/jour · 7 places · 7 couchages · automatique",
+      de: "ab 130 €/Tag · 7 Sitze · 7 Betten · Automatik",
+      ru: "от 130 €/день · 7 мест · 7 спальных · автомат",
+      ua: "від 130 €/день · 7 місць · 7 спальних · автомат",
+    },
   };
   for (const [name, meta] of Object.entries(cardMeta)) {
     out = out.replaceAll(
@@ -359,7 +367,7 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
     );
   }
 
-  if (slug === "ford-weinsberg" || slug === "fiat-mclouis-mc4-379" || slug === "peugeot-chausson") {
+  if (slug === "ford-weinsberg" || slug === "fiat-mclouis-mc4-379" || slug === "peugeot-chausson" || slug === "ford-rimor-kilig-79-plus") {
     out = afterGallery(out);
   }
 
@@ -381,6 +389,19 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
       de: `<h2>Für wen dieses Ford Weinsberg passt</h2><p>Das Ford Weinsberg CaraSuite 650 MEG passt für ein Paar oder eine Familie mit bis zu vier Personen. Es hat vier Betten, ein Schaltgetriebe und zwei ISOFIX-Halterungen. Es ist 6,99 m lang, 2,30 m breit und 2,92 m hoch. Abholung und Rückgabe sind in ${link("alquiler-autocaravana-alicante", "Alicante")}, ${link("alquiler-autocaravana-torrevieja", "Torrevieja")} und am ${link("alquiler-autocaravana-aeropuerto-alicante", "Flughafen Alicante")}, ohne Aufpreis.</p>`,
       ru: `<h2>Кому подходит этот Ford Weinsberg</h2><p>Ford Weinsberg CaraSuite 650 MEG подходит паре или семье до четырёх человек. В нём четыре спальных места, механическая коробка и два крепления ISOFIX. Размеры: 6,99 м в длину, 2,30 м в ширину и 2,92 м в высоту. Выдача и возврат в ${link("alquiler-autocaravana-alicante", "Аликанте")}, ${link("alquiler-autocaravana-torrevieja", "Торревьехе")} и в ${link("alquiler-autocaravana-aeropuerto-alicante", "аэропорту Аликанте")}, без доплаты.</p>`,
       ua: `<h2>Кому підходить цей Ford Weinsberg</h2><p>Ford Weinsberg CaraSuite 650 MEG підходить парі або родині до чотирьох осіб. У ньому чотири спальних місця, механічна коробка і два кріплення ISOFIX. Розміри: 6,99 м завдовжки, 2,30 м завширшки і 2,92 м заввишки. Видача і повернення в ${link("alquiler-autocaravana-alicante", "Аліканте")}, ${link("alquiler-autocaravana-torrevieja", "Торрев'єсі")} та в ${link("alquiler-autocaravana-aeropuerto-alicante", "аеропорту Аліканте")}, без доплати.</p>`,
+    };
+    out = out.replace('<div id="cr-booking-slot"></div>', `<div class="cr-vehicle-note">${note[lang]}</div><div id="cr-booking-slot"></div>`);
+  }
+
+  if (slug === "ford-rimor-kilig-79-plus") {
+    const link = (path: string, label: string) => `<a href="${pagePath(lang, path)}">${label}</a>`;
+    const note: Record<Lang, string> = {
+      es: `<h2>Para quién es este Ford Rimor</h2><p>El Ford Rimor Kilig 79 Plus es automático y tiene las mismas condiciones que el Fiat: desde 130 € al día y depósito de 1.200 €. Lleva 7 cinturones y 7 camas: literas traseras, cama basculante y dinette convertible. Mide 6,97 m de largo, 2,34 m de ancho y 2,85 m de alto. La recogida y la devolución son en ${link("alquiler-autocaravana-alicante", "Alicante")}, ${link("alquiler-autocaravana-torrevieja", "Torrevieja")} y el ${link("alquiler-autocaravana-aeropuerto-alicante", "aeropuerto de Alicante")}, sin suplemento.</p>`,
+      en: `<h2>Who this Ford Rimor is for</h2><p>The Ford Rimor Kilig 79 Plus is automatic and follows the same conditions as the Fiat: from €130 a day and a €1,200 deposit. It has 7 seatbelts and 7 beds: rear bunks, a drop-down bed and a convertible dinette. It is 6.97 m long, 2.34 m wide and 2.85 m high. Pickup and return are in ${link("alquiler-autocaravana-alicante", "Alicante")}, ${link("alquiler-autocaravana-torrevieja", "Torrevieja")} and at ${link("alquiler-autocaravana-aeropuerto-alicante", "Alicante Airport")}, at no extra cost.</p>`,
+      fr: `<h2>À qui convient ce Ford Rimor</h2><p>Le Ford Rimor Kilig 79 Plus est automatique et suit les mêmes conditions que le Fiat : dès 130 € par jour et une caution de 1 200 €. Il a 7 ceintures et 7 couchages : lits superposés à l'arrière, lit relevable et dinette convertible. Il mesure 6,97 m de long, 2,34 m de large et 2,85 m de haut. La prise en charge et le retour se font à ${link("alquiler-autocaravana-alicante", "Alicante")}, à ${link("alquiler-autocaravana-torrevieja", "Torrevieja")} et à l'${link("alquiler-autocaravana-aeropuerto-alicante", "aéroport d'Alicante")}, sans supplément.</p>`,
+      de: `<h2>Für wen dieses Ford Rimor passt</h2><p>Das Ford Rimor Kilig 79 Plus hat ein Automatikgetriebe und dieselben Bedingungen wie der Fiat: ab 130 € pro Tag und 1.200 € Kaution. Es hat 7 Gurte und 7 Betten: Heck-Etagenbetten, ein Hubbett und eine umbaubare Sitzgruppe. Es ist 6,97 m lang, 2,34 m breit und 2,85 m hoch. Abholung und Rückgabe sind in ${link("alquiler-autocaravana-alicante", "Alicante")}, ${link("alquiler-autocaravana-torrevieja", "Torrevieja")} und am ${link("alquiler-autocaravana-aeropuerto-alicante", "Flughafen Alicante")}, ohne Aufpreis.</p>`,
+      ru: `<h2>Кому подходит этот Ford Rimor</h2><p>Ford Rimor Kilig 79 Plus — автомат, условия как у Fiat: от 130 € в день и депозит 1 200 €. В нём 7 ремней и 7 спальных мест: задние двухъярусные кровати, опускная кровать и раскладывающийся диван. Размеры: 6,97 м в длину, 2,34 м в ширину и 2,85 м в высоту. Выдача и возврат в ${link("alquiler-autocaravana-alicante", "Аликанте")}, ${link("alquiler-autocaravana-torrevieja", "Торревьехе")} и в ${link("alquiler-autocaravana-aeropuerto-alicante", "аэропорту Аликанте")}, без доплаты.</p>`,
+      ua: `<h2>Кому підходить цей Ford Rimor</h2><p>Ford Rimor Kilig 79 Plus — автомат, умови як у Fiat: від 130 € на день і депозит 1 200 €. У ньому 7 ременів і 7 спальних місць: задні двоярусні ліжка, підйомне ліжко і розкладний диван. Розміри: 6,97 м завдовжки, 2,34 м завширшки і 2,85 м заввишки. Видача і повернення в ${link("alquiler-autocaravana-alicante", "Аліканте")}, ${link("alquiler-autocaravana-torrevieja", "Торрев'єсі")} та в ${link("alquiler-autocaravana-aeropuerto-alicante", "аеропорту Аліканте")}, без доплати.</p>`,
     };
     out = out.replace('<div id="cr-booking-slot"></div>', `<div class="cr-vehicle-note">${note[lang]}</div><div id="cr-booking-slot"></div>`);
   }
@@ -409,6 +430,14 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
       de: "Peugeot Chausson in Alicante mieten",
       ru: "Аренда Peugeot Chausson в Аликанте",
       ua: "Оренда Peugeot Chausson в Аліканте",
+    },
+    "ford-rimor-kilig-79-plus": {
+      es: "Alquiler Ford Rimor Kilig 79 Plus en Alicante",
+      en: "Ford Rimor Kilig 79 Plus motorhome rental in Alicante",
+      fr: "Location Ford Rimor Kilig 79 Plus à Alicante",
+      de: "Ford Rimor Kilig 79 Plus in Alicante mieten",
+      ru: "Аренда Ford Rimor Kilig 79 Plus в Аликанте",
+      ua: "Оренда Ford Rimor Kilig 79 Plus в Аліканте",
     },
   };
   if (vehicleHeading[slug]) {
@@ -442,6 +471,14 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
       de: "Grundriss Fiat McLouis",
       ru: "Планировка Fiat McLouis",
       ua: "Планування Fiat McLouis",
+    },
+    "ford-rimor-kilig-79-plus": {
+      es: "Plano del Ford Rimor",
+      en: "Ford Rimor floor plan",
+      fr: "Plan du Ford Rimor",
+      de: "Grundriss Ford Rimor",
+      ru: "Планировка Ford Rimor",
+      ua: "Планування Ford Rimor",
     },
   };
   if (planAlt[slug]) {

@@ -10,6 +10,7 @@ import termsHtml from "../../public/mirror/terms-conditions/index.html?raw";
 import fordHtml from "../../public/mirror/ford-weinsberg/index.html?raw";
 import fiatHtml from "../../public/mirror/fiat-mclouis-mc4-379/index.html?raw";
 import peugeotHtml from "../../public/mirror/peugeot-chausson/index.html?raw";
+import rimorHtml from "../../public/mirror/ford-rimor-kilig-79-plus/index.html?raw";
 
 const documents: Record<string, string> = {
   "the-advantages-of-traveling-in-motorhomes-in-spain": advantagesHtml,
@@ -21,6 +22,7 @@ const documents: Record<string, string> = {
   "ford-weinsberg": fordHtml,
   "fiat-mclouis-mc4-379": fiatHtml,
   "peugeot-chausson": peugeotHtml,
+  "ford-rimor-kilig-79-plus": rimorHtml,
 };
 
 function extractBody(html: string) {

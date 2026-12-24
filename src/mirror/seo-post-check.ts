@@ -8,6 +8,7 @@ const allowedLinks = new Set([
   "/ford-weinsberg",
   "/fiat-mclouis-mc4-379",
   "/peugeot-chausson",
+  "/ford-rimor-kilig-79-plus",
   "/alquiler-autocaravana-alicante",
   "/alquiler-autocaravana-torrevieja",
   "/alquiler-autocaravana-elche",

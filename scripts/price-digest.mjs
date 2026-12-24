@@ -3,11 +3,12 @@ import { dirname } from "node:path";
 
 const FILE = "/workspace/data/price-looks.json";
 const TO = "info@caravanrent-alicante.com";
-const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson"];
+const ORDER = ["fiat-mclouis-mc4-379", "ford-weinsberg", "peugeot-chausson", "ford-rimor-kilig-79-plus"];
 const NAMES = {
   "fiat-mclouis-mc4-379": "Фиат",
   "ford-weinsberg": "Форд",
   "peugeot-chausson": "Пежо",
+  "ford-rimor-kilig-79-plus": "Римор",
 };
 
 function madrid(date = new Date()) {

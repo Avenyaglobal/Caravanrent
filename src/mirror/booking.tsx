@@ -203,6 +203,7 @@ const vans = [
   { id: "ford-weinsberg", name: "Ford Weinsberg", auto: false },
   { id: "peugeot-chausson", name: "Peugeot Chausson", auto: false },
   { id: "fiat-mclouis-mc4-379", name: "Fiat McLouis", auto: true },
+  { id: "ford-rimor-kilig-79-plus", name: "Ford Rimor", auto: true },
 ] as const;
 
 const flags: Record<string, string> = {
