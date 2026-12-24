@@ -726,25 +726,25 @@ const pages: Record<PlaceSlug, Record<Lang, Copy>> = {
 const fleet = [
   {
     href: "/mirror/ford-rimor-kilig-79-plus",
-    img: "/mirror/wp-content/uploads/2026/12/rimor-coast-square.webp",
+    img: "/mirror/wp-content/uploads/2026/12/cover-rimor.webp",
     name: "Ford Rimor",
     auto: true,
   },
   {
     href: "/mirror/ford-weinsberg",
-    img: "/mirror/wp-content/uploads/2025/01/2ford.webp",
+    img: "/mirror/wp-content/uploads/2026/12/cover-weinsberg.webp",
     name: "Ford Weinsberg",
     auto: false,
   },
   {
     href: "/mirror/peugeot-chausson",
-    img: "/mirror/wp-content/uploads/2025/01/1-1024x1024.webp",
+    img: "/mirror/wp-content/uploads/2026/12/cover-chausson.webp",
     name: "Peugeot Chausson",
     auto: false,
   },
   {
     href: "/mirror/fiat-mclouis-mc4-379",
-    img: "/mirror/wp-content/uploads/2026/10/fiat-hero.webp",
+    img: "/mirror/wp-content/uploads/2026/12/cover-mclouis.webp",
     name: "Fiat McLouis",
     auto: true,
   },

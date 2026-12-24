@@ -128,7 +128,7 @@ const fixes = `
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
-  aspect-ratio: 1 / 1 !important;
+  aspect-ratio: 1671 / 941 !important;
   object-fit: cover !important;
   object-position: center !important;
   border-radius: 20px !important;
@@ -494,9 +494,10 @@ const fixes = `
 .vehicle-page .elementor-widget-image img.attachment-large {
   width: 100% !important;
   height: auto !important;
-  aspect-ratio: 1 / 1 !important;
+  aspect-ratio: 1671 / 941 !important;
   object-fit: cover !important;
   object-position: center !important;
+  border-radius: 20px !important;
 }
 .mirror-page .elementor-gallery__container {
   display: grid !important;
@@ -795,7 +796,7 @@ const fixes = `
     color: #fff;
     text-decoration: none;
   }
-  .mirror-page .cr-place-card img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+  .mirror-page .cr-place-card img { width: 100%; aspect-ratio: 1671 / 941; object-fit: cover; }
   .mirror-page .cr-place-card strong,
   .mirror-page .cr-place-card span,
   .mirror-page .cr-place-card em { padding: 0 12px; color: #fff; font-style: normal; }
