@@ -1,6 +1,7 @@
 import { createServerFn } from "@tanstack/react-start";
 
 const FEEDS: Record<string, string> = {
+  "ford-rimor-kilig-79-plus": "https://www.yescapa.es/ical/4jvqcYDD1Btn3Rl_NLl7xi7dd3wAW1LNYLLnoM9hzeeWY5sqAYUKIFujRk6ZbWym/export/",
   "ford-weinsberg": "https://www.yescapa.es/ical/lHmvcBJluEpvKCC219bZ7_3ezd3zjUlemelTzOki2CBHXGTF3eYx51NEvIYzfQJ-/export/",
   "peugeot-chausson": "https://www.yescapa.es/ical/ZKvdq1kpBaCDsxv4V2EfgmSTg_sdtsCtMdBcm4PCZcKYg1WBUgORxOlvaTVe_UP-/export/",
   "fiat-mclouis-mc4-379": "https://www.yescapa.es/ical/bc0iyEJnLMcgCZVpHu3U-D_M9BHsxAmGb5ToELKaw-U3hcyEXhkq_KB7KkFnGOYu/export/",

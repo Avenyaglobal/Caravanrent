@@ -725,6 +725,12 @@ const pages: Record<PlaceSlug, Record<Lang, Copy>> = {
 
 const fleet = [
   {
+    href: "/mirror/ford-rimor-kilig-79-plus",
+    img: "/mirror/wp-content/uploads/2026/12/rimor-hero.webp",
+    name: "Ford Rimor",
+    auto: true,
+  },
+  {
     href: "/mirror/ford-weinsberg",
     img: "/mirror/wp-content/uploads/2025/01/2ford.webp",
     name: "Ford Weinsberg",
@@ -740,12 +746,6 @@ const fleet = [
     href: "/mirror/fiat-mclouis-mc4-379",
     img: "/mirror/wp-content/uploads/2026/10/fiat-hero.webp",
     name: "Fiat McLouis",
-    auto: true,
-  },
-  {
-    href: "/mirror/ford-rimor-kilig-79-plus",
-    img: "/mirror/wp-content/uploads/2026/12/rimor-hero.webp",
-    name: "Ford Rimor",
     auto: true,
   },
 ];
