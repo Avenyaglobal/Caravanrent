@@ -520,6 +520,23 @@ const fixes = `
   object-fit: cover;
   display: block;
 }
+.mirror-page .e-gallery-item.cr-floorplan {
+  background: #fff;
+}
+.mirror-page .e-gallery-item.cr-floorplan .e-gallery-image {
+  background-size: contain !important;
+  background-repeat: no-repeat !important;
+  background-position: center !important;
+  background-color: #fff !important;
+}
+.mirror-page .e-gallery-item.cr-floorplan img {
+  object-fit: contain !important;
+  background: #fff;
+}
+.mirror-page .e-gallery-item.cr-plan-wide {
+  grid-column: span 2;
+  aspect-ratio: 1024 / 426;
+}
 .mirror-page .elementor-icon-list--layout-traditional .elementor-icon-list-text { white-space: nowrap; }
 @media (max-width: 767px) {
   .mirror-page .elementor-gallery__container { gap: 2px !important; }

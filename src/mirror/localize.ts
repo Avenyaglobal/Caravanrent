@@ -418,5 +418,36 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
     );
   }
 
+  const planAlt: Record<string, Record<Lang, string>> = {
+    "ford-weinsberg": {
+      es: "Plano del Ford Weinsberg",
+      en: "Ford Weinsberg floor plan",
+      fr: "Plan du Ford Weinsberg",
+      de: "Grundriss Ford Weinsberg",
+      ru: "Планировка Ford Weinsberg",
+      ua: "Планування Ford Weinsberg",
+    },
+    "peugeot-chausson": {
+      es: "Plano del Peugeot Chausson",
+      en: "Peugeot Chausson floor plan",
+      fr: "Plan du Peugeot Chausson",
+      de: "Grundriss Peugeot Chausson",
+      ru: "Планировка Peugeot Chausson",
+      ua: "Планування Peugeot Chausson",
+    },
+    "fiat-mclouis-mc4-379": {
+      es: "Plano del Fiat McLouis",
+      en: "Fiat McLouis floor plan",
+      fr: "Plan du Fiat McLouis",
+      de: "Grundriss Fiat McLouis",
+      ru: "Планировка Fiat McLouis",
+      ua: "Планування Fiat McLouis",
+    },
+  };
+  if (planAlt[slug]) {
+    const english = planAlt[slug].en;
+    out = out.replaceAll(english, planAlt[slug][lang]);
+  }
+
   return out;
 }
