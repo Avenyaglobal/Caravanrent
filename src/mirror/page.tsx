@@ -7,6 +7,7 @@ import extraCss from "@/mirror/extra.css?raw";
 import { startMirrorBehaviors } from "@/mirror/behaviors";
 import { localizeHtml } from "@/mirror/localize";
 import { languages, pageMeta, pagePath, siteOrigin, type Lang } from "@/mirror/locales";
+import { recordArticleView } from "@/mirror/article-views";
 import { seoPostByPath, seoPostImagePaths } from "@/mirror/seo-posts";
 import { getPageHtml } from "@/mirror/sources";
 import { placeHtml, placeMeta } from "@/mirror/places";
@@ -1304,6 +1305,12 @@ export function mirrorHead(lang: Lang, slug = "") {
   };
 }
 
+const articleSlugs = new Set([
+  "the-advantages-of-traveling-in-motorhomes-in-spain",
+  "what-to-take-on-a-motorhome-trip-to-spain-essential-packing-guide",
+  "how-to-choose-a-motorhome-for-rent-and-key-things-to-consider",
+]);
+
 export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
   const clean = slug.replace(/^\/+|\/+$/g, "");
   const source = placeHtml(clean, lang) ?? getPageHtml(slug, lang);
@@ -1315,6 +1322,20 @@ export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
   const vehicle = ["ford-weinsberg", "fiat-mclouis-mc4-379", "peugeot-chausson", "ford-rimor-kilig-79-plus"].includes(slug);
   const [slot, setSlot] = useState<HTMLElement | null>(null);
   const [factsSlot, setFactsSlot] = useState<HTMLElement | null>(null);
+
+  useEffect(() => {
+    const post = seoPostByPath(lang, clean);
+    const id = post?.id || (articleSlugs.has(clean) ? clean : "");
+    if (!id || navigator.webdriver) return;
+    const key = `cr-av:${id}:${lang}`;
+    try {
+      if (sessionStorage.getItem(key)) return;
+      sessionStorage.setItem(key, "1");
+    } catch {
+      return;
+    }
+    recordArticleView({ data: { id, lang } }).catch(() => undefined);
+  }, [lang, clean]);
 
   useEffect(() => {
     const stop = startMirrorBehaviors();
