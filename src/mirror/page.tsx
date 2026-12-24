@@ -128,6 +128,15 @@ const fixes = `
   width: 100% !important;
   max-width: 100% !important;
   height: auto !important;
+  aspect-ratio: 1 / 1 !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  border-radius: 20px !important;
+}
+.mirror-page .elementor-element-9ba51d6 .widget-image-caption {
+  color: #fff;
+  font-size: 17px;
+  margin-block-start: 5px;
 }
 .mirror-page .elementor-element-61fb838 { display: none !important; }
 @media (min-width: 1025px) {
