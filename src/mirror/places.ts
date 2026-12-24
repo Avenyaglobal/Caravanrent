@@ -738,7 +738,7 @@ const fleet = [
   },
   {
     href: "/mirror/fiat-mclouis-mc4-379",
-    img: "/mirror/wp-content/uploads/2026/10/fiat-01.webp",
+    img: "/mirror/wp-content/uploads/2026/10/fiat-hero.webp",
     name: "Fiat McLouis",
     auto: true,
   },
