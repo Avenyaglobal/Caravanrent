@@ -264,6 +264,19 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
     }
   }
 
+  const modelYear: Record<string, string> = {
+    "ford-weinsberg": "2024",
+    "peugeot-chausson": "2024",
+    "fiat-mclouis-mc4-379": "2025",
+    "ford-rimor-kilig-79-plus": "2027",
+  };
+  if (modelYear[slug]) {
+    out = out.replace(
+      /(Model:\s*[^<]+<\/span><\/li>)/,
+      `$1<li class="elementor-icon-list-item"><span class="elementor-icon-list-text">Year: ${modelYear[slug]}</span></li>`,
+    );
+  }
+
   const isofixCount: Record<string, string> = {
     "ford-weinsberg": "2",
     "peugeot-chausson": "3",
