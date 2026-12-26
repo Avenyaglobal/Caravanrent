@@ -6,6 +6,7 @@ const nav = [
   { href: "/", label: "Home" },
   { href: "/#how", label: "How it works" },
   { href: "/#aboutus", label: "About us" },
+  { href: "/#vans", label: "Our fleet" },
   { href: "/#faq", label: "FAQ" },
   { href: "/#reviews", label: "Reviews" },
   { href: "/#blog", label: "Blog" },

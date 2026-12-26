@@ -77,6 +77,7 @@ const phrases: Record<string, Partial<Record<Lang, string>>> = {
   Home: { es: "Inicio", fr: "Accueil", de: "Start", ru: "Главная", ua: "Головна" },
   "How It Works": { es: "Cómo funciona", fr: "Comment ça marche", de: "So funktioniert's", ru: "Как это работает", ua: "Як це працює" },
   "About us": { es: "Sobre nosotros", fr: "À propos", de: "Über uns", ru: "О нас", ua: "Про нас" },
+  "Our fleet": { es: "Nuestra flota", fr: "Notre flotte", de: "Unsere Flotte", ru: "Наш флот", ua: "Наш флот" },
   FAQ: { es: "Preguntas", fr: "FAQ", de: "FAQ", ru: "Вопросы", ua: "Питання" },
   Reviews: { es: "Opiniones", fr: "Avis", de: "Bewertungen", ru: "Отзывы", ua: "Відгуки" },
   Blog: { es: "Blog", fr: "Blog", de: "Blog", ru: "Блог", ua: "Блог" },

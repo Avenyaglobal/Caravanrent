@@ -140,6 +140,7 @@ function sectionHref(lang: Lang, id: string) {
 const menuSections: Record<string, string> = {
   "How It Works": "how",
   "About us": "aboutus",
+  "Our fleet": "vans",
   FAQ: "faq",
   Reviews: "reviews",
   Blog: "blog",
