@@ -324,7 +324,7 @@ export function BookingForm({ lang, vehicle }: { lang: Lang; vehicle?: string })
   const [from, setFrom] = useState("");
   const [to, setTo] = useState("");
   const [place, setPlace] = useState(places[lang][2]);
-  const [drop, setDrop] = useState(places[lang][1]);
+  const [drop, setDrop] = useState(places[lang][2]);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
   const [dial, setDial] = useState("34");
@@ -434,7 +434,7 @@ export function BookingForm({ lang, vehicle }: { lang: Lang; vehicle?: string })
       setFrom("");
       setTo("");
       setPlace(places[lang][2]);
-      setDrop(places[lang][1]);
+      setDrop(places[lang][2]);
       setName("");
       setPhone("");
       setEmail("");
