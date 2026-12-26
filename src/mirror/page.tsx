@@ -2,7 +2,6 @@ import { useEffect, useState } from "react";
 import { createPortal } from "react-dom";
 import { notFound } from "@tanstack/react-router";
 import { BookingForm } from "@/mirror/booking";
-import { RentalFacts } from "@/mirror/rental-facts";
 import extraCss from "@/mirror/extra.css?raw";
 import { startMirrorBehaviors } from "@/mirror/behaviors";
 import { localizeHtml } from "@/mirror/localize";
@@ -560,7 +559,12 @@ const fixes = `
   object-fit: contain !important;
   background: #fff;
 }
-.mirror-page .elementor-icon-list--layout-traditional .elementor-icon-list-text { white-space: nowrap; }
+.mirror-page .elementor-icon-list--layout-traditional .elementor-icon-list-text { white-space: normal; }
+.mirror-page [data-aos] {
+  opacity: 1 !important;
+  transform: none !important;
+  visibility: visible !important;
+}
 @media (max-width: 767px) {
   .mirror-page .elementor-gallery__container { gap: 2px !important; }
 }
@@ -1321,7 +1325,6 @@ export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
   );
   const vehicle = ["ford-weinsberg", "fiat-mclouis-mc4-379", "peugeot-chausson", "ford-rimor-kilig-79-plus"].includes(slug);
   const [slot, setSlot] = useState<HTMLElement | null>(null);
-  const [factsSlot, setFactsSlot] = useState<HTMLElement | null>(null);
 
   useEffect(() => {
     const post = seoPostByPath(lang, clean);
@@ -1338,9 +1341,13 @@ export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
   }, [lang, clean]);
 
   useEffect(() => {
-    const stop = startMirrorBehaviors();
+    let stop = () => {};
+    try {
+      stop = startMirrorBehaviors();
+    } catch {
+      /* Keep the calendar and the rest of the page if a menu script fails. */
+    }
     setSlot(document.getElementById("cr-booking-slot"));
-    setFactsSlot(document.getElementById("cr-rental-facts"));
     const box = document.getElementById("trustindex-reviews");
     if (box && !box.querySelector("script")) {
       box.innerHTML =
@@ -1354,7 +1361,6 @@ export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
     return () => {
       stop();
       setSlot(null);
-      setFactsSlot(null);
     };
   }, [lang, slug]);
 
@@ -1363,7 +1369,6 @@ export function MirrorPage({ lang, slug = "" }: { lang: Lang; slug?: string }) {
       <style dangerouslySetInnerHTML={{ __html: extraCss + fixes }} />
       <div dangerouslySetInnerHTML={{ __html: html }} />
       {slot ? createPortal(<BookingForm lang={lang} vehicle={vehicle ? slug : undefined} />, slot) : null}
-      {factsSlot ? createPortal(<RentalFacts lang={lang} />, factsSlot) : null}
     </div>
   );
 }

@@ -63,6 +63,15 @@ const copy: Record<Lang, { title: string; lines: string[] }[]> = {
   ],
 };
 
+export function rentalFactsHtml(lang: Lang) {
+  return `<div class="cr-facts">${copy[lang]
+    .map(
+      (group) =>
+        `<section><h3>${group.title}</h3>${group.lines.map((line) => `<p>${line}</p>`).join("")}</section>`,
+    )
+    .join("")}</div>`;
+}
+
 export function RentalFacts({ lang }: { lang: Lang }) {
   return (
     <div className="cr-facts">

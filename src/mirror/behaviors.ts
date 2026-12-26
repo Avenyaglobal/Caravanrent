@@ -204,8 +204,11 @@ export function startMirrorBehaviors() {
   );
 
   if (window.location.hash && window.scrollY < 8) {
-    const section = document.querySelector(window.location.hash);
-    section?.scrollIntoView({ block: "start" });
+    try {
+      document.querySelector(window.location.hash)?.scrollIntoView({ block: "start" });
+    } catch {
+      /* A hash that is not a CSS selector must not stop photos or the calendar. */
+    }
   }
 
   const onFaq = (event: Event) => {

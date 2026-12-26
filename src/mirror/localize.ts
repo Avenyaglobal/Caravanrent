@@ -5,6 +5,7 @@ import { contentSlugs } from "@/mirror/sources";
 import { homePlaceLinks } from "@/mirror/places";
 import siteHeader from "@/mirror/site-header.html?raw";
 import { languageCode, languageName, languages, pagePath, translate, type Lang } from "@/mirror/locales";
+import { rentalFactsHtml } from "@/mirror/rental-facts";
 import { termsCopy } from "@/mirror/terms-copy";
 
 const entities: Record<string, string> = {
@@ -307,6 +308,12 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
   });
 
   if (slug === "category/blog") out = fillBlogExcerpts(out, lang);
+  out = out.replace('<div id="cr-rental-facts"></div>', `<div id="cr-rental-facts">${rentalFactsHtml(lang)}</div>`);
+  out = out.replace(
+    /<div class="e-gallery-image([^>]*?)data-thumbnail="([^"]+)"([^>]*)>\s*<\/div>/g,
+    (_full, before: string, url: string, after: string) =>
+      `<div class="e-gallery-image${before}data-thumbnail="${url}"${after}><img src="${url}" alt=""></div>`,
+  );
   out = out.replaceAll('action="/mirror/wp-comments-post.php"', 'action="#"');
 
   let navToggle = 0;
