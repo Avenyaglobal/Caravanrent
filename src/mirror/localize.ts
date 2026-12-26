@@ -263,6 +263,19 @@ export function localizeHtml(html: string, lang: Lang, slug = "") {
     }
   }
 
+  const isofixCount: Record<string, string> = {
+    "ford-weinsberg": "2",
+    "peugeot-chausson": "3",
+    "fiat-mclouis-mc4-379": "0",
+    "ford-rimor-kilig-79-plus": "2",
+  };
+  if (isofixCount[slug]) {
+    out = out.replace(
+      /(Beds:\s*\d+\s*person<\/span><\/li>)/,
+      `$1<li class="elementor-icon-list-item"><span class="elementor-icon-list-text">ISOFIX: ${isofixCount[slug]}</span></li>`,
+    );
+  }
+
   out = out.replace(/>([^<]+)</g, (full, text: string) => {
     const key = decode(text).replace(/\s+/g, " ").trim();
     const next = translate(key, lang);
