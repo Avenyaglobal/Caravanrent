@@ -323,7 +323,7 @@ export function BookingForm({ lang, vehicle }: { lang: Lang; vehicle?: string })
   const van = vans.find((item) => item.id === vehicle);
   const [from, setFrom] = useState("");
   const [to, setTo] = useState("");
-  const [place, setPlace] = useState(places[lang][1]);
+  const [place, setPlace] = useState(places[lang][2]);
   const [drop, setDrop] = useState(places[lang][1]);
   const [name, setName] = useState("");
   const [phone, setPhone] = useState("");
@@ -433,7 +433,7 @@ export function BookingForm({ lang, vehicle }: { lang: Lang; vehicle?: string })
       });
       setFrom("");
       setTo("");
-      setPlace(places[lang][1]);
+      setPlace(places[lang][2]);
       setDrop(places[lang][1]);
       setName("");
       setPhone("");
